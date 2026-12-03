@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">豆包唤醒</string>
+    <string name="a11y_label">豆包唤醒（自动打开豆包通话）</string>
+    <string name="a11y_desc">听到「Hey Jarvis」后，自动打开豆包并点「打电话」；通话结束后继续等待唤醒。只读取豆包的界面来找按钮，不收集任何内容。</string>
+</resources>
