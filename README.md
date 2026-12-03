@@ -1,4 +1,4 @@
-# 豆包唤醒（XiaoDouWake）
+# 豆包唤醒（DoubaoWake）
 
 旧手机放在客厅常开。说「**Hey Jarvis**」，手机会「嘀」一声，自动打开豆包并开始语音通话；说「再见」或挂断后回到待命。
 
@@ -25,7 +25,7 @@ HeyJarvisDetector 移植自 openWakeWord 的流式推理：1760 个采样 → `m
 
 ## 安装和第一次设置
 
-1. `adb install -r XiaoDouWake.apk`
+1. `adb install -r DoubaoWake.apk`
 2. App 里第 1～4 项（麦克风、无障碍、后台运行、悬浮窗）可以用 ADB 一次设好：
    ```bash
    adb shell pm grant com.family.xiaodou android.permission.RECORD_AUDIO
@@ -76,7 +76,7 @@ Git Bash 里运行带 `/sdcard` 的命令前，先 `export MSYS_NO_PATHCONV=1`�
 
 ```bash
 JAVA_HOME="C:/Users/txp/Android/jdk-17.0.21+9" ./gradlew assembleRelease
-# 输出：app/build/outputs/apk/release/app-release.apk
+# 输出：app/build/outputs/apk/release/app-release.apk（复制为 DoubaoWake.apk 再安装）
 ```
 
 ## 许可证说明
