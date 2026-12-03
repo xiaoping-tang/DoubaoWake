@@ -25,13 +25,13 @@ HeyJarvisDetector 移植自 openWakeWord 的流式推理：1760 个采样 → `m
 
 ## 安装和第一次设置
 
-1. 从 [Releases](https://github.com/xiaoping-tang/DoubaoWake/releases) 下载最新的 `DoubaoWake.apk`，再装到手机上。仓库是私有的，下载要先登录 GitHub，有两种方法：
-   - 电脑上用 GitHub CLI 下载，再用 ADB 安装：
+1. 从 [Releases](https://github.com/xiaoping-tang/DoubaoWake/releases) 下载最新的 `DoubaoWake.apk`，再装到手机上（不用登录 GitHub），有两种方法：
+   - 电脑上下载（浏览器下载，或用 GitHub CLI），再用 ADB 安装：
      ```bash
      gh release download --repo xiaoping-tang/DoubaoWake --pattern DoubaoWake.apk --clobber
      adb install -r DoubaoWake.apk
      ```
-   - 或者在手机浏览器里登录 GitHub，打开 Releases 页面，下载 APK 后直接点开安装（需要允许浏览器「安装未知应用」）。
+   - 或者在手机浏览器里打开 Releases 页面，下载 APK 后直接点开安装（需要允许浏览器「安装未知应用」）。
 2. App 里第 1～4 项（麦克风、无障碍、后台运行、悬浮窗）可以用 ADB 一次设好：
    ```bash
    adb shell pm grant com.family.xiaodou android.permission.RECORD_AUDIO
