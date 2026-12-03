@@ -25,7 +25,13 @@ HeyJarvisDetector 移植自 openWakeWord 的流式推理：1760 个采样 → `m
 
 ## 安装和第一次设置
 
-1. `adb install -r DoubaoWake.apk`
+1. 从 [Releases](https://github.com/xiaoping-tang/DoubaoWake/releases) 下载最新的 `DoubaoWake.apk`，再装到手机上。仓库是私有的，下载要先登录 GitHub，有两种方法：
+   - 电脑上用 GitHub CLI 下载，再用 ADB 安装：
+     ```bash
+     gh release download --repo xiaoping-tang/DoubaoWake --pattern DoubaoWake.apk --clobber
+     adb install -r DoubaoWake.apk
+     ```
+   - 或者在手机浏览器里登录 GitHub，打开 Releases 页面，下载 APK 后直接点开安装（需要允许浏览器「安装未知应用」）。
 2. App 里第 1～4 项（麦克风、无障碍、后台运行、悬浮窗）可以用 ADB 一次设好：
    ```bash
    adb shell pm grant com.family.xiaodou android.permission.RECORD_AUDIO
@@ -77,6 +83,12 @@ Git Bash 里运行带 `/sdcard` 的命令前，先 `export MSYS_NO_PATHCONV=1`�
 ```bash
 JAVA_HOME="C:/Users/txp/Android/jdk-17.0.21+9" ./gradlew assembleRelease
 # 输出：app/build/outputs/apk/release/app-release.apk（复制为 DoubaoWake.apk 再安装）
+```
+
+发布新版本：先把 `app/build.gradle.kts` 里的 `versionCode` 加 1、`versionName` 改成新版本号，编译后上传到 Release（APK 不提交进仓库）：
+
+```bash
+gh release create v1.1 DoubaoWake.apk --title "豆包唤醒 v1.1" --notes "更新内容"
 ```
 
 ## 许可证说明
